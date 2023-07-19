@@ -5,7 +5,7 @@
   * You can also sign in as a demo user.
 * Each created user will have their own profile page that contains user details and shared posts of their workouts which other users can interact with.
 * As logged-in users, users will be able to interact with other features such as creating and saving routes, creating or joining groups, commenting and liking posts, and giving Bravos to other users. 
-  * Logged-out users will be redirected when to a login or signup page when a certain feature requires a logged-in user. 
+  * Logged-out users will be redirected to a login or signup page when a certain feature requires a logged-in user. 
 * When users create a profile, the profile button in the nav bar will change to provide options to redirect to another feature. 
 
 ## 2. Routes
