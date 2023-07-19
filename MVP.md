@@ -9,9 +9,9 @@
 * When users create a profile, the profile button in the nav bar will change to provide options to redirect to another feature. 
 
 ## 2. Routes
-* CREATE:
-* READ:
-* DELETE:
+* CREATE: Logged-in users can create workout routes by setting a start and end location on a map and providing details about the workout.
+* READ: All users will be able to see the route posted to the owner's profile with information such as distance, pace, duration, map, and optional images. 
+* DELETE: Logged-in users will be able to only delete routes they have created.
 
 ## 3. Groups
 * CREATE: Users will be able to create a group for their favorite sport.
@@ -27,10 +27,10 @@
 * UPDATE: Logged-in users can only edit comments they have posted.
 * DELETE: Logged-in users can only delete comments they have posted.
 
-## 5. Favorite
-* CREATE: Logged-in users will be able to click a Plus button to save a workout. 
-* READ: Logged-in users will be able to navigate to a favorites page to view their favorite workouts.
-* DELETE: Logged-in users will be able to delete a favorite workout from their favorites page or the profile they have saved it from by clicking a minus button.
+## 5. Friends
+* CREATE: Logged-in users will be able to click a friend button on another user's profile to add as a friend. 
+* READ: Logged-in users will be able to view a list of their friends on their own profile page. Clicking on the friend's name/image redirects to the friend's profile page. 
+* DELETE: Logged-in users will be able to remove a friend by clicking an x beside the name on their own profile page or when on the friends profile, by clicking an unfriend button. 
 
 ## 6. Bravo (kudos)
 * CREATE: Logged-in users will be able to shout "BRAVO" by clicking a party hat emblem on other users' posts. 
