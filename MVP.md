@@ -1,6 +1,6 @@
 # EnduroTrak Features List
 
-EnduroTrak is a social media fitness website where athletes can record, share, and compare their workouts with other users providing detailed data such as speed, distance, and duration. 
+EnduroTrak is a social fitness network where athletes can record, share, and compare their workouts with other users providing detailed data such as speed, distance, and duration. 
 
 ## 1. Users
 * Users will be able to sign up with their name, email, password, and confirm password. Users will be able to log out.
