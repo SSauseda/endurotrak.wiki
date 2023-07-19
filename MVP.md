@@ -11,7 +11,12 @@
 ## 2. Routes
 
 ## 3. Groups
-
+* CREATE: Users will be able to create a group for their favorite sport.
+  * Once a group is created, Users will become admins for their group.
+* READ: Logged-in users will be able to view a list of groups available to join.
+  * Admins will be able to access a manage group page to view a list of groups they have created.
+* UPDATE: Logged-in admin users will be able to change the details of their own group(s).
+* DELETE: Logged-in admin users will be able to delete their group.
 
 ## 4. Comments
 
