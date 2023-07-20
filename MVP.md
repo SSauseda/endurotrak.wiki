@@ -23,9 +23,9 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
 * UPDATE: Logged-in users can only edit comments they have posted.
 * DELETE: Logged-in users can only delete comments they have posted.
 
-## 4. followers
+## 4. Followers
 * CREATE: Logged-in users will be able to click a follow button on another user's profile to follow a user. 
-* READ: Logged-in users will be able to view a list of users they are following on their own profile page. Clicking on the followers name/image redirects to the friend's profile page. 
+* READ: Logged-in users will be able to view a list of users they are following on their own profile page. Clicking on the follower's name/image redirects to the friend's profile page. 
 * DELETE: Logged-in users will be able to unfollow a user by clicking a button beside the name on their own profile page or when on the other user's profile, by clicking an unfollow button. 
 
 ## 5. Bravo (kudos)
