@@ -5,34 +5,30 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
 ## 1. Users
 * Users will be able to sign up with their name, email, password, and confirm password. Users will be able to log out.
   * You can also sign in as a demo user.
-* Each created user will have their own profile page that contains user details and shared posts of their workouts which other users can interact with.
-* As logged-in users, users will be able to interact with other features such as creating and saving routes, creating or joining groups, commenting and liking posts, and giving Bravos to other users. 
+* Each created user will have their own profile page that contains user details, following and followers, and challenges they have participated in.
+* As logged-in users, users will be able to interact with other features such as following users, joining challenges, posting their results, commenting and liking posts, and giving Bravos to other users. 
   * Logged-out users will be redirected to a login or signup page when a certain feature requires a logged-in user. 
 * When users create a profile, the profile button in the nav bar will change to provide options to redirect to another feature. 
 
-## 2. Workout
-* CREATE: Logged-in users can create workout routes by setting a start and end location on a map and providing details about the workout.
-* READ: All users will be able to see the route posted to the owner's profile with information such as distance, pace, duration, map, and optional images. 
-* DELETE: Logged-in users will be able to only delete routes they have created.
+## 2. Challenges
+* CREATE: Logged-in users will be able to create challenges for others to participate in with a brief description. Participants will be able to post their results to show up on the leaderboard with a brief description of their workout. 
+* READ: All users will be able to view a list of challenges available to join. Only logged-in users will be able to participate in a challenge. When on a specific challenge page, Users who have participated and posted will show up on a leaderboard.
+  * When clicking on a user's name on the leaderboard, a modal pops up with the workout details and the owner's "about workout" post. 
+* UPDATE: Logged-in admin users will be able to change the details of their own challenges or modify participants. Participants will be able to edit their posts.
+* DELETE: Logged-in admin users will be able to delete their challenges. Participants will be able to remove their results from the leaderboard.
 
-## 3. Challenges
-* CREATE: Logged-in users will be able to create challenges for others to participate in with a brief description.
-* READ: All users will be able to view a list of challenges available to join. Only logged-in users will be able to participate in a challenge. When on a specific challenge page, Users who have participated will show up on a leaderboard
-* UPDATE: Logged-in admin users will be able to change the details of their own challenges.
-* DELETE: Logged-in admin users will be able to delete their challenges.
-
-## 4. Comments
-* CREATE: Logged-in users will be able to comment on other users' workouts. 
+## 3. Comments
+* CREATE: Logged-in users will be able to comment on other users' challenge results. 
 * READ: All users can view comments on any profile. 
 * UPDATE: Logged-in users can only edit comments they have posted.
 * DELETE: Logged-in users can only delete comments they have posted.
 
-## 5. Friends
-* CREATE: Logged-in users will be able to click a friend button on another user's profile to add as a friend. 
-* READ: Logged-in users will be able to view a list of their friends on their own profile page. Clicking on the friend's name/image redirects to the friend's profile page. 
-* DELETE: Logged-in users will be able to remove a friend by clicking an x beside the name on their own profile page or when on the friends profile, by clicking an unfriend button. 
+## 4. followers
+* CREATE: Logged-in users will be able to click a follow button on another user's profile to follow a user. 
+* READ: Logged-in users will be able to view a list of users they are following on their own profile page. Clicking on the followers name/image redirects to the friend's profile page. 
+* DELETE: Logged-in users will be able to unfollow a user by clicking a button beside the name on their own profile page or when on the other user's profile, by clicking an unfollow button. 
 
-## 6. Bravo (kudos)
+## 5. Bravo (kudos)
 * CREATE: Logged-in users will be able to shout "BRAVO" by clicking a party hat emblem on other users' posts. 
 * READ: Logged-in users will be able to see a number for the amount of Bravos received.
 
