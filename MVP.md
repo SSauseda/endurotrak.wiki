@@ -10,7 +10,7 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
   * Logged-out users will be redirected to a login or signup page when a certain feature requires a logged-in user. 
 * When users create a profile, the profile button in the nav bar will change to provide options to redirect to another feature. 
 
-## 2. Activity
+## 2. Workout
 * CREATE: Logged-in users can create workout routes by setting a start and end location on a map and providing details about the workout.
 * READ: All users will be able to see the route posted to the owner's profile with information such as distance, pace, duration, map, and optional images. 
 * DELETE: Logged-in users will be able to only delete routes they have created.
