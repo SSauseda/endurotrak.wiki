@@ -3,7 +3,7 @@
 EnduroTrak is a social fitness network where athletes can record, share, and compare their workouts with other users providing detailed data such as speed, distance, and duration. 
 
 ## 1. Users
-* Users will be able to sign up with their name, email, password, and confirm password. Users will be able to log out.
+* Users will be able to sign up with their username, email, password, and confirm password. Users will be able to log out.
   * You can also sign in as a demo user.
 * Each created user will have their own profile page that contains user details, following and followers, and challenges they have participated in.
 * As logged-in users, users will be able to interact with other features such as following users, joining challenges, posting their results, commenting and liking posts, and giving Bravos to other users. 
