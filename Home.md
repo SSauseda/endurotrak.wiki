@@ -1,4 +1,4 @@
 Welcome to the endurotrak wiki!
 
 
-![EnduraTrak](https://github.com/SSauseda/endurotrak/assets/108492423/a058d77b-e6da-4a65-9418-ed58012ebc24)
+![EnduraTrak (1)](https://github.com/SSauseda/endurotrak/assets/108492423/b2d9af6c-fb93-4710-845b-fe800ba29a18)
