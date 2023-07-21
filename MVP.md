@@ -16,7 +16,7 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
 * UPDATE: Logged-in admin users will be able to change the details of their own challenges or modify participants. 
 * DELETE: Logged-in admin users will be able to delete their challenges.
 
-** 3. Challenge results
+## 3. Challenge results
 * CREATE: Logged-in users who are participating in a challenge will be able to post their results to show up on a leaderboard with a brief description.
 * READ: All users will be able to see the leaderboard of all results posted with the distance and pace of the workout. 
   * When a user clicks on a result, a modal opens to show the workout details and description. 
