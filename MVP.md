@@ -11,15 +11,21 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
 * When users create a profile, the profile button in the nav bar will change to provide options to redirect to another feature. 
 
 ## 2. Challenges
-* CREATE: Logged-in users will be able to create challenges for others to participate in with a brief description. Participants will be able to post their results to show up on the leaderboard with a brief description of their workout. 
+* CREATE: Logged-in users will be able to create challenges for others to participate in with a brief description.
 * READ: All users will be able to view a list of challenges available to join. Only logged-in users will be able to participate in a challenge. When on a specific challenge page, Users who have participated and posted will show up on a leaderboard.
-  * When clicking on a user's name on the leaderboard, a modal pops up with the workout details and the owner's "about workout" post. 
-* UPDATE: Logged-in admin users will be able to change the details of their own challenges or modify participants. Participants will be able to edit their posts.
-* DELETE: Logged-in admin users will be able to delete their challenges. Participants will be able to remove their results from the leaderboard.
+* UPDATE: Logged-in admin users will be able to change the details of their own challenges or modify participants. 
+* DELETE: Logged-in admin users will be able to delete their challenges.
+
+** 3. Challenge results
+* CREATE: Logged-in users who are participating in a challenge will be able to post their results to show up on a leaderboard with a brief description.
+* READ: All users will be able to see the leaderboard of all results posted with the distance and pace of the workout. 
+  * When a user clicks on a result, a modal opens to show the workout details and description. 
+* UPDATE: Logged-in users will be able to edit the details and description of their workout posted. 
+* DELETE: Logged-in users will be able to only delete their own results to remove themselves from the leaderboard.
 
 ## 3. Comments
-* CREATE: Logged-in users will be able to comment on other users' challenge results. 
-* READ: All users can view comments on any profile. 
+* CREATE: Logged-in users will be able to comment on other users' challenge results within the results modal. 
+* READ: All users can view comments on each result. 
 * UPDATE: Logged-in users can only edit comments they have posted.
 * DELETE: Logged-in users can only delete comments they have posted.
 
