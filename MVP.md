@@ -13,8 +13,8 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
 ## 2. Challenges
 * CREATE: Logged-in users will be able to create challenges for others to participate in with a brief description.
 * READ: All users will be able to view a list of challenges available to join. Only logged-in users will be able to participate in a challenge. When on a specific challenge page, Users who have participated and posted will show up on a leaderboard.
-* UPDATE: Logged-in admin users will be able to change the details of their own challenges or modify participants. 
-* DELETE: Logged-in admin users will be able to delete their challenges.
+* UPDATE: Logged-in users will be able to change the details of their own challenges or modify participants. 
+* DELETE: Logged-in users will be able to delete their challenges.
 
 ## 3. Challenge results
 * CREATE: Logged-in users who are participating in a challenge will be able to post their results to show up on a leaderboard with a brief description.
@@ -22,18 +22,18 @@ EnduroTrak is a social fitness network where athletes can record, share, and com
   * When a user clicks on a result, a modal opens to show the workout details and description. 
 * DELETE: Logged-in users will be able to only delete their own results to remove themselves from the leaderboard.
 
-## 3. Comments
+## 4. Comments
 * CREATE: Logged-in users will be able to comment on other users' challenge results within the results modal. 
 * READ: All users can view comments on each result. 
 * UPDATE: Logged-in users can only edit comments they have posted.
 * DELETE: Logged-in users can only delete comments they have posted.
 
-## 4. Followers
+## 5. Followers
 * CREATE: Logged-in users will be able to click a follow button on another user's profile to follow a user. 
 * READ: Logged-in users will be able to view a list of users they are following on their own profile page. Clicking on the follower's name/image redirects to the friend's profile page. 
 * DELETE: Logged-in users will be able to unfollow a user by clicking a button beside the name on their own profile page or when on the other user's profile, by clicking an unfollow button. 
 
-## 5. Bravo (kudos)
+## 6. Bravo (kudos)
 * CREATE: Logged-in users will be able to shout "BRAVO" by clicking a party hat emblem on other users' posts. 
 * READ: Logged-in users will be able to see a number for the amount of Bravos received.
 
